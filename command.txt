@@ -1,0 +1,2 @@
+g++ -std=c++17 test_libapplication.cpp jsCodeGenerator/jsCodegen.cpp -o test_libapplication
+./test_libapplication
